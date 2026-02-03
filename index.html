@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Calculadora de Idade</title>
+</head>
+<body>
+    <div class="container">
+        
+        <h1>Calculadora de Idade</h1>
+        
+        <form class="age-calculator-form" action="#" method="post">
+            
+            <div class="input-group">
+                <label for="dataNascimento">Data de Nascimento:</label>
+                <input type="number" name="nascimento" id="dataNascimento" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="dataAtual">Ano Presente:</label>
+                <input type="number" name="anopresente" id="dataAtual" required>
+            </div>
+            
+            <div class="button">
+                <button class="btn-calcular" id="btnCalcular" type="button">Calcular</button>
+            </div>
+            
+            <p id="resultado"></p>
+
+        </form>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
